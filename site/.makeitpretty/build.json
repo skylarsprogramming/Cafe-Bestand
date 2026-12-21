@@ -1,9 +1,9 @@
 {
   "generator": "Make It Pretty",
   "files": {
-    "404.html": "47bbf2232142ecc27f3fd934c69acc9435d7ba8ea176688051e4fe7b76f94174",
+    "404.html": "21e53a9d8165f555974496aac431ffc9fdb77c26dde94def16a32925dfd49dae",
     "_headers": "876ca83cb2fbcbb1c74d49389b07c7f40cdae06e5d19b6334560a15f40a0fb3a",
-    "employee-reports.html": "05b687efb8cb6bdf2fa90baf8fb368dc7c9896caba6afa303ed503c42af2d186",
+    "employee-reports.html": "ea95cadbce5deeedce7b95915b5739290b55769627b698da63a9b9a5e8c57c70",
     "fonts/dm-sans-100-italic.ttf": "44eccafa64e0a827a60b5b324d2161619303b62ad276bd0070e06d51aba0bc8f",
     "fonts/dm-sans-100.ttf": "b2f975616c5deb6fe4cfc3360a5463529fd1a275f98f673ad2cc79f1d001723e",
     "fonts/dm-sans-200-italic.ttf": "25e084ac946b98ba6fab435bcd9085ed119442bc370a5f27542b3fb5a0cfc827",
@@ -29,10 +29,10 @@
     "fonts/manrope-600.ttf": "68ed4be49ec7d32f07b42f9232dc01ca1df7a77be1d9b0731aac74db58235f34",
     "fonts/manrope-700.ttf": "ea1f264039fed13fd36e6d6f49fcae4fe7007def02cf2972b5c7f6d6f1349d06",
     "fonts/manrope-800.ttf": "a8291b05b2732801abdbbb6d06866c57431c3b990638462423e692151b5e0895",
-    "index.html": "ea796766587902c208d225121199446e2269a10d50d62025a585a5edc8865460",
-    "inventory.html": "6ed4b735c1011a2545f401c5c79091f5058788e84933a1ea49eaaa2578d4f5e1",
-    "menu-products.html": "9cd4f039bef16e6279e7dd4273f23a457e570a1e7f6c106960cdf40760a4095d",
-    "shopping-list.html": "27fb1aabf2770d47cafebe72a4f24492df290e26a2b867a3d8a3ab0a531620ea",
+    "index.html": "94df4588c76b1fc75ff03cade78b2b9481a39a6bda2c85231c84108349f922b4",
+    "inventory.html": "2615104f830450d582d6ee44102729972fb7a33518ee4a6cbf869cfdc91de049",
+    "menu-products.html": "833d92c375026bbfc08c0ac20bfef5a40eb846c5eceb370fa17b885c0b0e21e1",
+    "shopping-list.html": "56307d95f4ebe5c75cabea153dbc800312ebccc593627973b7f35db368a72436",
     "styles.css": "acb9609d33bc5f05b26d91577be50228c61eabb26d39677b34a21043c50e898d"
   }
 }
